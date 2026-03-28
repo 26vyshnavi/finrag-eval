@@ -1,0 +1,12 @@
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+data/raw/
+data/processed/
+results/
+*.faiss
+*.pkl
+.DS_Store
